@@ -1,8 +1,8 @@
 # FedEAS: WHERE to Generate Matters
 
-Official code for **"WHERE to Generate Matters: Budget-Aware Synthetic Augmentation for Label-Skewed Federated Learning"**.
+Official code for **"WHERE to Generate Matters: Budget-Aware Synthetic Augmentation for Label Skewed Federated Learning"** ([arXiv:2607.06616](https://arxiv.org/abs/2607.06616)).
 
-> **Note:** This paper was submitted to ACCV 2026 and has since been withdrawn. It is not published at ACCV.
+> **Note:** This paper was submitted to ACCV 2026 and has since been withdrawn. It is available as an arXiv preprint and is not published at ACCV.
 
 Label skew in federated learning (FL) causes client drift and lowers global accuracy. Synthetic data can reduce this imbalance, but fully balancing every client costs a lot of generation. **FedEAS** gives each client an *entropy-adaptive per-class generation budget*, computed from its local label distribution only. The budget decides both **how much** each client generates and **where** (which classes) the samples go. The total generation budget follows from the per-client budgets instead of being fixed in advance.
 
@@ -115,11 +115,14 @@ Baseline hyperparameters: FedProx μ=1.0, SCAFFOLD global lr 1.0, MOON τ=0.5 an
 ## Citation
 
 ```bibtex
-@misc{fedeas2026,
-  title  = {WHERE to Generate Matters: Budget-Aware Synthetic Augmentation for Label-Skewed Federated Learning},
-  author = {TODO},
-  year   = {2026},
-  note   = {Code: https://github.com/dltkddn050602/FedEAS}
+@misc{lee2026where,
+  title         = {WHERE to Generate Matters: Budget-Aware Synthetic Augmentation for Label Skewed Federated Learning},
+  author        = {Lee, Sangwoo and Park, Sunghwan and Lee, Jaewoo},
+  year          = {2026},
+  eprint        = {2607.06616},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2607.06616}
 }
 ```
 
