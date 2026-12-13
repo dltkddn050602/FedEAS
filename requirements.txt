@@ -1,0 +1,33 @@
+# Tested with Python 3.11, torch 2.10, torchvision 0.25, CUDA GPU.
+torch
+torchvision
+numpy
+rich
+pandas
+visdom
+Pillow
+scipy
+matplotlib
+scikit-learn
+faiss-cpu
+pynvml
+PyYAML
+ray[default]
+tensorboard
+cvxpy
+hydra-core
+omegaconf
+flwr-datasets
+statsmodels
+pytorch-minimize
+
+# Class-conditional DDPM generator (FedEAS / Uniform / Missing-only)
+denoising-diffusion-pytorch==2.2.6
+ema-pytorch
+einops
+
+# Optional: Stable Diffusion backend (use_ddpm=0)
+# diffusers
+# transformers
+# accelerate
+# peft

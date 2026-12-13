@@ -1,0 +1,43 @@
+# caches
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# run outputs (hydra + FL-bench)
+out/
+outputs/
+multirun/
+
+# generator checkpoints (distributed via GitHub Releases)
+checkpoints/
+
+# datasets and generated partitions
+data/*/
+!data/utils/
+!data/download/
+!data/femnist/
+!data/celeba/
+!data/leaf_utils/
+!data/domain/
+data/femnist/data
+data/femnist/meta
+data/celeba/data
+data/celeba/meta
+data/domain/raw
+*.tar.gz
+*.npy
+*.pkl
+partition_md5.txt
+
+# misc outputs
+*.pt
+*.pth
+*.safetensors
+*.csv
+nohup*.out
+*.log
